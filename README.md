@@ -26,7 +26,7 @@ These projects demonstrate my focus on modernizing infrastructure and reducing o
 
 * **[GCP GitOps Lighthouse](https://github.com/Ramirezr10/gcp-gitops-lighthouse-config):** A declarative framework using **ArgoCD** and **K3s** to establish a single Source of Truth for cluster configurations.
 * **[Hybrid Cloud Failover](https://github.com/Ramirezr10/terraform-hybrid-cloud-failover):** A cost-optimized, cross-cloud disaster recovery strategy using **Terraform** to manage failover between AWS and GCP.
-* **[GKE DevSecOps Pipeline](https://github.com/Ramirezr10/gke-terraform-devsecops-pipeline):** A "Zero-Key" CI/CD pipeline leveraging **Workload Identity Federation (WIF)** to eliminate the risk of credential leakage.
+* **[Fabric-guard-x](https://github.com/Ramirezr10/fabric-guard-x):** A self-healing daemon for Kubernetes AI pods that monitors secondary network fabrics and automatically restores lost Layer 3 routes.
 
 
 
